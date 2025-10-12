@@ -11,9 +11,13 @@
     <title>HTML5 Only Portfolio </title>
     <link rel="icon" href="fav-icon.jpg" type="image/x-icon">
     <link rel="stylesheet" href="style.css">
+    <script src=""></script>
+    <style></style>
+    <base href="http://127.0.0.1:5500/index.html">
 </head>
 <body>
-    <!-- <center> -->
+    <main aria-label="Portfolio-main">
+      <section aria-label="about-author">
         <img style="width: 200px; height: 200px; border-radius: 100px;" src="avatar.jpg" alt="profile image">
 
         <h2>I do code and make content about it!</h2>
@@ -22,14 +26,20 @@
             specializing in backend development. My expertise lies in crafting robust and scalable
             Saas-based architectures on the Amazon AWS platform.
         </p>
+      </section>
 
+      <div>
         <button>Get in Touch</button>
         <button>Download CV</button>
+      </div>
 
+      <section aria-label="tech-tools">
         <h3>EXPERIENCE WITH</h3>
 
         <p>JavaScript | Node.js | HTML | CSS | React</p>
+      </section>
 
+      <section aria-label="projects">
         <h2>PROJECTS</h2>
 
         <table>
@@ -46,7 +56,9 @@
                 </td>
             </tr>
         </table>
+      </section>
 
+      <section aria-label="experience">
         <h2>EXPERIENCE</h2>
 
         <h3>Lead Software Engineer at Google</h3>
@@ -71,7 +83,8 @@
           Focused on backend  system for large-scale social media platforms, ensuring scalabilty
           and reliability across user engagement features.
         </p>
-
+      </section>
+      <section aria-label="footer">
         <h2>CONTACT</h2>
         <p>
           Seasoned full-stack software engineer with over 8 years of hands-on experience in designing
@@ -82,6 +95,7 @@
         <p>
           Instagram | X (Twitter) | Youtube
         </p>
-    <!-- </center> -->
+      </section>
+    </main>
 </body>
 </html>
